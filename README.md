@@ -1,4 +1,4 @@
-# 🎓 Aplikasi Pendaftaran Mahasiswa (CLI)
+#  Aplikasi Pendaftaran Mahasiswa (CLI)
 
 Aplikasi berbasis konsol (*Command Line Interface*) yang ditulis menggunakan bahasa pemrograman **Go (Golang)** untuk mengelola sistem pendaftaran mahasiswa baru di perguruan tinggi, lengkap dengan manajemen kuota jurusan, penentuan status kelulusan otomatis, pencarian data, serta pengurutan data.
 
@@ -8,7 +8,7 @@ Aplikasi berbasis konsol (*Command Line Interface*) yang ditulis menggunakan bah
 
 ---
 
-## ✨ Fitur Utama
+##  Fitur Utama
 
 ### 1. Manajemen Jurusan
 - **Tambah, Edit, & Hapus Jurusan:** Mengelola kode jurusan, nama jurusan, dan kapasitas kuota maksimal (maksimal 20 jurusan).
@@ -37,13 +37,13 @@ Mencari detail data mahasiswa berdasarkan **Nomor Pendaftaran** menggunakan dua 
 
 ---
 
-## 🛠️ Teknologi & Struktur Data
+##  Teknologi & Struktur Data
 - **Bahasa:** Go (Standard Library: `bufio`, `fmt`, `os`, `strconv`, `strings`)
 - **Struktur Data:** *Static Array* (`TabJurusan[20]` dan `TabMahasiswa[100]`) dan `struct` (`Jurusan`, `Mahasiswa`).
 
 ---
 
-## 🚀 Cara Menjalankan Program
+##  Cara Menjalankan Program
 
 1. **Pastikan Go sudah terinstal** di perangkat Anda:
    ```bash
